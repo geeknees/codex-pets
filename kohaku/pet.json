@@ -1,0 +1,6 @@
+{
+  "id": "kohaku",
+  "displayName": "Kohaku",
+  "description": "A corrected compact Codex digital pet based on Kohaku, with the face and eyes matched to the provided close-up reference.",
+  "spritesheetPath": "spritesheet.webp"
+}
